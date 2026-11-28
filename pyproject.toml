@@ -51,7 +51,7 @@ dev = [
 "Bug Tracker" = "https://github.com/KarelZe/tclf/issues"
 
 [tool.ty.rules]
-unresolved-import = "error"
+import-not-found = "error"
 unused-ignore-comment = "warn"
 possibly-unresolved-reference = "error"
 division-by-zero = "error"
