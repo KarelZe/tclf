@@ -607,7 +607,7 @@ class ClassicalClassifier(ClassifierMixin, BaseEstimator):
             npt.NDArray: probabilities
         """
         # assign 0.5 to all classes. Required for strategy 'constant'.
-        prob = np.full((X.shape[0], 2), 0.5)  # ty:ignore[unresolved-attribute]
+        prob = np.full((X.shape[0], 2), 0.5)  # ty:ignore[missing-union-attribute]
 
         # Class can be assumed to be -1 or 1 for strategy 'random'.
         # Class might be zero though for strategy constant. Mask non-zeros.
