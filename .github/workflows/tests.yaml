@@ -38,7 +38,7 @@ jobs:
         verbose: true
     - name: Run benchmarks
       if: matrix.os == 'ubuntu-latest' && matrix.python-version == '3.11'
-      uses: CodSpeedHQ/action@ca909ca8b60401c041f627a1d9117aa90dce9524 # v5.8.1
+      uses: CodSpeedHQ/action@3035313c2eadbc2a714709ef24bffd2f82b9c469 # v5.8.2
       with:
         mode: simulation
         token: ${{ secrets.CODSPEED_TOKEN }}
