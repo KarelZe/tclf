@@ -17,4 +17,4 @@ jobs:
       # The local ty hook runs from the project environment.
       - run: uv sync --frozen --no-build
       - run: echo "$PWD/.venv/bin" >> "$GITHUB_PATH"
-      - uses: j178/prek-action@ffc18817213fd6a7359ef0c4a8f3bcbc1590bee2 # v3.1.2
+      - uses: j178/prek-action@a823005f58e444f53aa44082571ac2cc45c38a87 # v3.1.3
